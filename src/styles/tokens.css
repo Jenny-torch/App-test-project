@@ -1,0 +1,35 @@
+/* Design tokens pulled from Figma (Testing-MCP file).
+   Keep these in sync with the Figma variable definitions. */
+:root {
+  /* Surfaces */
+  --background-plain: #ffffff;
+  --card-fill: #ffffff;
+  --card-stroke: #e6edf2;
+  --navy-gray-100-whisper: #f4f9fc;
+  --navy-gray-200-dusk: #e6edf2;
+  --navy-gray-900-midnight: #192538;
+
+  /* Text */
+  --text-primary: #000c1f;
+  --text-secondary: #303b4c;
+  --text-inverse-primary: #ffffff;
+  --neutral-900: #090b0c;
+
+  /* Temperature / alert direction */
+  --temp-hot: #ff5d58; /* over threshold (up arrow) */
+  --temp-cold: #2979ff; /* under threshold (down arrow) */
+  --red-800: #e01a00; /* "ACTIVE NOW" label */
+
+  /* Alert tag */
+  --tag-fill: #fff269;
+  --tag-stroke: #ffe745;
+
+  /* Typography */
+  --font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+
+  /* Radii */
+  --radius-sheet: 32px;
+  --radius-card: 8px;
+  --radius-pill: 56px;
+}

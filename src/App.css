@@ -1,0 +1,50 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy-gray-100-whisper);
+  font-family: var(--font-family);
+}
+
+.page__sensor {
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.page__eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.page__name {
+  margin: 4px 0 0;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.page__reading {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 600;
+  color: var(--temp-hot);
+}
+
+.page__view-alerts {
+  margin-top: 16px;
+  height: 48px;
+  padding: 0 24px;
+  background: var(--navy-gray-900-midnight);
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-inverse-primary);
+  cursor: pointer;
+}
